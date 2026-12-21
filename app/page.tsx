@@ -19,7 +19,9 @@ export default function Page() {
   const [menu, setMenu] = useState(false);
   const order = calculate(qty, delivery);
 
-  useEffect(() => window.scrollTo(0, 0), [step]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [step]);
 
   const reset = () => { setStep(1); setQty(EMPTY); setDelivery(false); setName(""); setAddress(""); setPay("bank"); setAccept(false); setError(""); setMenu(false); };
   const review = () => {
