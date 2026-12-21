@@ -16,12 +16,12 @@ export default function OrderSummary({ order }: { order: ReturnType<typeof calcu
             <span className="flex-1 text-sm">{i.name} ({i.qty} กล่อง)</span><b>{baht(i.total)}</b>
           </div>
         ))}
-        <div className="border-t border-white/15 pt-2 text-sm">
+        <div className="border-t border-fg/15 pt-2 text-sm">
           <Row label="ยอดรวมสินค้า" value={baht(order.subtotal)} />
           <Row label={<><Tag size={16} />ส่วนลด (ครบ {DISCOUNT_MIN_BOXES} กล่อง ลด {DISCOUNT_RATE * 100}%)</>} value={`-${baht(order.discount)}`} color="text-mint" />
           <Row label={<><Truck size={16} />ค่าจัดส่ง</>} value={baht(order.shipping)} />
         </div>
-        <div className="mt-2 flex items-center justify-between rounded-xl bg-[#302d6b] p-4 text-xl font-bold">
+        <div className="mt-2 flex items-center justify-between rounded-xl bg-iris/20 p-4 text-xl font-bold">
           <span>ยอดสุทธิ</span><span className="text-2xl">{baht(order.net)}</span>
         </div>
       </div>
