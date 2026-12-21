@@ -8,8 +8,8 @@ export const DISCOUNT_RATE = 0.1;
 export const DELIVERY_FEE = 40;
 export const DEPOSIT_RATE = 0.3;
 export const PAYMENT_INFO = {
-  bank: "ธนาคาร / เลขบัญชี / ชื่อบัญชีของร้าน (แก้ใน lib/order.ts)",
-  promptpay: "หมายเลขพร้อมเพย์ของร้าน (แก้ใน lib/order.ts)",
+  bank: "67-67-67-67",
+  promptpay: "099-676-6677",
 };
 
 export type Quantities = Record<string, string>;
